@@ -1,0 +1,14 @@
+{
+  "description": "宛名ラベル印刷（住所録CSV→面付け）",
+  "name": "win-app-address-label",
+  "private": true,
+  "scripts": {
+    "prepare-web": "node scripts/prepare-web.mjs",
+    "tauri": "tauri",
+    "test": "node --test test/core.test.js"
+  },
+  "version": "0.1.0",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.4"
+  }
+}

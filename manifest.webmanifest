@@ -1,0 +1,1 @@
+{"background_color":"#f4f6f8","description":"住所録CSVから宛名ラベルシートに面付けした印刷用レイアウトを作ります。ファイル内容を外部送信せず、PC内だけで処理します。","display":"standalone","icons":[{"sizes":"192x192","src":"icon-192.png","type":"image/png"},{"sizes":"512x512","src":"icon-512.png","type":"image/png"}],"lang":"ja","name":"宛名ラベル印刷","short_name":"宛名ラベル印刷","start_url":"./index.html","theme_color":"#1f7ae0"}
